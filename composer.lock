@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d4b14c3eb139c72cec2515e532b4aee3",
+    "content-hash": "b35b0c4231db28df03eacd393a08ada2",
     "packages": [
         {
             "name": "brick/math",
@@ -141,6 +141,40 @@
             ],
             "time": "2026-09-06T14:11:38+00:00",
             "published-time": "2026-09-06T14:15:00+00:00"
+        },
+        {
+            "name": "datio/source-offeneregister",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "packages/source-offeneregister",
+                "reference": "f7b73acdfdce061f91441a9194facee704d2eb4a"
+            },
+            "require": {
+                "illuminate/database": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Datio\\SourceOffeneregister\\OffeneRegisterServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Datio\\SourceOffeneregister\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "Read-only OpenRegister SQLite connection for Laravel.",
+            "transport-options": {
+                "relative": true
+            }
         },
         {
             "name": "dflydev/dot-access-data",
@@ -10262,7 +10296,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "datio/source-offeneregister": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {

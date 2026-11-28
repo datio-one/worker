@@ -1,0 +1,25 @@
+{
+    "name": "datio/source-offeneregister",
+    "description": "Read-only OpenRegister SQLite connection for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Datio\\SourceOffeneregister\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Datio\\SourceOffeneregister\\OffeneRegisterServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

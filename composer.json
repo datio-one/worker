@@ -8,8 +8,15 @@
         "framework"
     ],
     "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "packages/source-offeneregister"
+        }
+    ],
     "require": {
         "php": "^8.3",
+        "datio/source-offeneregister": "@dev",
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0"
     },
