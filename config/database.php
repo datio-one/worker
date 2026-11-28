@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Str;
 use Pdo\Mysql;
+use Pdo\Sqlite;
 
 return [
 
@@ -42,6 +43,20 @@ return [
             'journal_mode' => null,
             'synchronous' => null,
             'transaction_mode' => 'DEFERRED',
+        ],
+
+        'openregister' => [
+            'driver' => 'sqlite',
+            'database' => env('OPENREGISTER_DATABASE', database_path('openregister.db')),
+            'prefix' => '',
+            'foreign_key_constraints' => false,
+            'busy_timeout' => null,
+            'journal_mode' => null,
+            'synchronous' => null,
+            'transaction_mode' => 'DEFERRED',
+            'options' => [
+                Sqlite::ATTR_OPEN_FLAGS => Sqlite::OPEN_READONLY,
+            ],
         ],
 
         'mysql' => [
