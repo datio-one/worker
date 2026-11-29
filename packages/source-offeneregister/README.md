@@ -1,3 +1,13 @@
+<p align="center">
+    <a href="https://laravel.com"><img alt="Laravel 13" src="https://img.shields.io/badge/Laravel-v13-orange?logo=Laravel&color=FF2D20"></a>
+</p>
+<p align="center">
+    <a href="https://github.com/datio-one/worker/actions/workflows/pest.yml"><img alt="Pest" src="https://github.com/datio-one/worker/actions/workflows/pest.yml/badge.svg"></a>
+    <a href="https://github.com/datio-one/worker/actions/workflows/pint.yml"><img alt="Laravel Pint" src="https://github.com/datio-one/worker/actions/workflows/pint.yml/badge.svg"></a>
+    <a href="https://github.com/datio-one/worker/actions/workflows/phpstan.yml"><img alt="PHPStan Level 5" src="https://github.com/datio-one/worker/actions/workflows/phpstan.yml/badge.svg"></a>
+    <a href="https://github.com/datio-one/source-offeneregister/blob/main/LICENSE.md"><img alt="License" src="https://img.shields.io/github/license/datio-one/source-offeneregister?color=blue&label=license"></a>
+</p>
+
 # Datio Source OffeneRegister
 
 Read-only access to the [OffeneRegister](https://offeneregister.de/) SQLite database for Laravel.
