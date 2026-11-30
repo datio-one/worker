@@ -1,4 +1,4 @@
-<p align="center"><a href="https://datio.one" target="_blank"><img src="https://datio.one/wp-content/uploads/2026/11/datio-logo.png" width="400" alt="Datio Logo"></a></p>
+<p align="center"><a href="https://datio.one" target="_blank"><img src="https://raw.githubusercontent.com/datio-one/brand/refs/heads/main/images/datio-logo-dark-150.png" height="75px" alt="Datio Logo"></a></p>
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
